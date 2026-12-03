@@ -231,6 +231,11 @@ hash = "2b2b3858549ca9c7bf70fc14f2f0c2ab6e2ce50e192cd2eaf102d08a72edab1b"
 metafile = true
 
 [[files]]
+file = "resourcepacks/key.pw.toml"
+hash = "fcc547a28dd3793515222ad91d582cf20bff29e5ddc97e1e67290df26ef22b8d"
+metafile = true
+
+[[files]]
 file = "resourcepacks/patrix-32x.pw.toml"
 hash = "525771d1469634e982c691efd3684fcbe7b149265302072b0bff49c95dfcdba8"
 metafile = true

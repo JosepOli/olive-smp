@@ -1,0 +1,13 @@
+name = "Key - Lock chests, other containers and doors"
+filename = "key-rp-8.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/amB1Riy4/versions/VATW1D2u/%5B26.3%5D%20Key%20RP%20v8.1.zip"
+hash-format = "sha512"
+hash = "5f45ea3a0712821b6af6489d85a947572f63fc3a6a2c57bcca1aa9aada540bf53dea974fd6ede2e53ffad9e16cf46a680266318cceea4f6da95e5e7d62d0ddf0"
+
+[update]
+[update.modrinth]
+mod-id = "amB1Riy4"
+version = "VATW1D2u"
