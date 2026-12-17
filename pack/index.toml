@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "b66107918ecac851c870a2b3847873d6a07c6db801cb7244e483010c850b15d5"
+hash = "56aa9ae85c571727638e2aaea2735a15a60c7928662016a9e23e009770c4269c"
 
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
